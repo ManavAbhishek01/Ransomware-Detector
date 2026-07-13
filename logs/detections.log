@@ -1,0 +1,43 @@
+2026-05-30 16:17:29,340 - ALERT | File: ./test_targets\document_0.txt | Reason: HIGH ENTROPY (7.9657) | PID: None
+2026-05-30 16:18:05,133 - ALERT | File: ./test_targets\document_0.txt | Reason: HIGH ENTROPY (7.9657) | PID: None
+2026-05-30 16:18:54,580 - ALERT | File: ./test_targets\document_0.txt | Reason: HIGH ENTROPY (7.9603) | PID: None
+2026-05-30 16:19:29,460 - ALERT | File: ./test_targets\document_0.txt.locked | Reason: HIGH ENTROPY (7.9603) | PID: None
+2026-05-30 16:22:29,797 - ALERT | File: ./test_targets\document_12.txt.locked | Reason: MASS DELETION (5 files in 5s) | PID: None
+2026-05-30 16:22:29,803 - ALERT | File: ./test_targets\document_13.txt.locked | Reason: MASS DELETION (6 files in 5s) | PID: None
+2026-05-30 16:22:29,807 - ALERT | File: ./test_targets\document_14.txt.locked | Reason: MASS DELETION (7 files in 5s) | PID: None
+2026-05-30 16:22:29,812 - ALERT | File: ./test_targets\document_15.txt.locked | Reason: MASS DELETION (8 files in 5s) | PID: None
+2026-05-30 16:22:29,815 - ALERT | File: ./test_targets\document_16.txt.locked | Reason: MASS DELETION (9 files in 5s) | PID: None
+2026-05-30 16:22:29,819 - ALERT | File: ./test_targets\document_17.txt.locked | Reason: MASS DELETION (10 files in 5s) | PID: None
+2026-05-30 16:22:29,822 - ALERT | File: ./test_targets\document_18.txt.locked | Reason: MASS DELETION (11 files in 5s) | PID: None
+2026-05-30 16:22:29,825 - ALERT | File: ./test_targets\document_19.txt.locked | Reason: MASS DELETION (12 files in 5s) | PID: None
+2026-05-30 16:22:29,829 - ALERT | File: ./test_targets\document_2.txt.locked | Reason: MASS DELETION (13 files in 5s) | PID: None
+2026-05-30 16:22:29,832 - ALERT | File: ./test_targets\document_3.txt.locked | Reason: MASS DELETION (14 files in 5s) | PID: None
+2026-05-30 16:22:29,835 - ALERT | File: ./test_targets\document_4.txt.locked | Reason: MASS DELETION (15 files in 5s) | PID: None
+2026-05-30 16:22:29,839 - ALERT | File: ./test_targets\document_5.txt.locked | Reason: MASS DELETION (16 files in 5s) | PID: None
+2026-05-30 16:22:29,841 - ALERT | File: ./test_targets\document_6.txt.locked | Reason: MASS DELETION (17 files in 5s) | PID: None
+2026-05-30 16:22:29,843 - ALERT | File: ./test_targets\document_7.txt.locked | Reason: MASS DELETION (18 files in 5s) | PID: None
+2026-05-30 16:22:29,847 - ALERT | File: ./test_targets\document_8.txt.locked | Reason: MASS DELETION (19 files in 5s) | PID: None
+2026-05-30 16:22:29,849 - ALERT | File: ./test_targets\document_9.txt.locked | Reason: MASS DELETION (20 files in 5s) | PID: None
+2026-05-30 16:23:12,900 - ALERT | File: ./test_targets\document_0.txt | Reason: HIGH ENTROPY (7.9544) | PID: None
+2026-05-30 16:23:46,410 - ALERT | File: ./test_targets\document_0.txt.locked | Reason: HIGH ENTROPY (7.9544) | PID: None
+2026-05-30 16:24:21,248 - ALERT | File: ./test_targets\document_1.txt.locked | Reason: HIGH ENTROPY (7.9603) | PID: None
+2026-05-30 16:24:58,879 - ALERT | File: ./test_targets\document_10.txt.locked | Reason: HIGH ENTROPY (7.9613) | PID: None
+2026-05-30 16:25:35,001 - ALERT | File: ./test_targets\document_11.txt.locked | Reason: HIGH ENTROPY (7.9529) | PID: None
+2026-05-30 16:26:11,665 - ALERT | File: ./test_targets\document_12.txt.locked | Reason: HIGH ENTROPY (7.9524) | PID: None
+2026-05-30 16:26:46,393 - ALERT | File: ./test_targets\document_13.txt.locked | Reason: HIGH ENTROPY (7.9492) | PID: None
+2026-05-30 16:31:53,009 - ALERT | File: ./test_targets\document_12.txt.locked | Reason: MASS DELETION (5 files in 5s) | PID: None
+2026-05-30 16:31:53,020 - ALERT | File: ./test_targets\document_13.txt.locked | Reason: MASS DELETION (6 files in 5s) | PID: None
+2026-05-30 16:31:53,031 - ALERT | File: ./test_targets\document_14.txt.locked | Reason: MASS DELETION (7 files in 5s) | PID: None
+2026-05-30 16:31:53,039 - ALERT | File: ./test_targets\document_15.txt.locked | Reason: MASS DELETION (8 files in 5s) | PID: None
+2026-05-30 16:31:53,047 - ALERT | File: ./test_targets\document_16.txt.locked | Reason: MASS DELETION (9 files in 5s) | PID: None
+2026-05-30 16:31:53,056 - ALERT | File: ./test_targets\document_17.txt.locked | Reason: MASS DELETION (10 files in 5s) | PID: None
+2026-05-30 16:31:53,065 - ALERT | File: ./test_targets\document_18.txt.locked | Reason: MASS DELETION (11 files in 5s) | PID: None
+2026-05-30 16:31:53,073 - ALERT | File: ./test_targets\document_19.txt.locked | Reason: MASS DELETION (12 files in 5s) | PID: None
+2026-05-30 16:31:53,079 - ALERT | File: ./test_targets\document_2.txt.locked | Reason: MASS DELETION (13 files in 5s) | PID: None
+2026-05-30 16:31:53,086 - ALERT | File: ./test_targets\document_3.txt.locked | Reason: MASS DELETION (14 files in 5s) | PID: None
+2026-05-30 16:31:53,092 - ALERT | File: ./test_targets\document_4.txt.locked | Reason: MASS DELETION (15 files in 5s) | PID: None
+2026-05-30 16:31:53,098 - ALERT | File: ./test_targets\document_5.txt.locked | Reason: MASS DELETION (16 files in 5s) | PID: None
+2026-05-30 16:31:53,105 - ALERT | File: ./test_targets\document_6.txt.locked | Reason: MASS DELETION (17 files in 5s) | PID: None
+2026-05-30 16:31:53,111 - ALERT | File: ./test_targets\document_7.txt.locked | Reason: MASS DELETION (18 files in 5s) | PID: None
+2026-05-30 16:31:53,117 - ALERT | File: ./test_targets\document_8.txt.locked | Reason: MASS DELETION (19 files in 5s) | PID: None
+2026-05-30 16:31:53,123 - ALERT | File: ./test_targets\document_9.txt.locked | Reason: MASS DELETION (20 files in 5s) | PID: None
